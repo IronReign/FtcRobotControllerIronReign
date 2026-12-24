@@ -24,6 +24,7 @@ public class DriverControls {
         remote_toggle.update();
         //activateCatapult();
         activateIntake();
+        handleFlywheel();
     }
     public void activateDriveTrain(){
         double forward = -remote_control.left_stick_y;

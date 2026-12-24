@@ -30,8 +30,8 @@ public class Flywheel implements Subsystem {
     private final LazyServo gate;
 
     //servo
-    public static double OPEN_POS_TICKS = 1640.0;
-    public static double CLOSE_POS_TICKS = 1500.0;
+    public static double OPEN_POS_TICKS = 1500.0;
+    public static double CLOSE_POS_TICKS = 1650.0;
 
     public static double goalRPM = 2750;
     public static double rpmTolerance = 25;
@@ -156,7 +156,7 @@ public class Flywheel implements Subsystem {
 
     @Override
     public void act() {
-        flywheel.setVelocity(ticksPerSecond);
+        flywheel.setVelocity(-ticksPerSecond);
         //feeder.setPower(currentFeedPower);
     }
 
